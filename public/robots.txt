@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://vietprodev.vn/sitemap.xml
+Host: vietprodev.vn
